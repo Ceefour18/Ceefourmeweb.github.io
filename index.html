@@ -18,7 +18,7 @@
 	<link rel="canonical" href="https://ceefour18.github.io/Ceefourmeweb.github.io/" />
 	<meta property="og:image:alt" content="Clement Akinsola — Bioinformatician. Cancer genomics, NGS analysis and medical AI evaluation." />
 	<meta name="twitter:card" content="summary_large_image" />
-	<meta name="theme-color" content="#ffffff" />
+	<meta name="theme-color" content="#000000" />
 	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232456e6'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23fff' text-anchor='middle'%3ECA%3C/text%3E%3C/svg%3E" />
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -74,10 +74,10 @@
 						</div>
 					</div>
 
-					<figure class="hero-fig">
-						<img src="images/macrophage-ifn-tcells.png" width="1408" height="1211" alt="Scatter plot of macrophage interferon-gamma score against T/NK-cell fraction for 52 patients across two cohorts, with a rising trend line; pooled rho 0.64." />
-						<figcaption><strong>From my research:</strong> in breast cancer, macrophage interferon response rises with T-cell infiltration. Each point is one patient. <a href="#projects">See the study</a></figcaption>
-					</figure>
+					<div class="hero-side">
+						<div class="tile"><h2>Now</h2><p>Researcher at the Medical Artificial Intelligence Laboratory (MAI Lab), Lagos, and MSc candidate in Cell &amp; Molecular Biology, University of Lagos (expected 2027)</p></div>
+						<div class="tile"><h2>Open to</h2><p>Bioinformatics roles and research collaborations, remote or relocation</p></div>
+					</div>
 				</div>
 
 				<div class="bento" aria-label="Highlights">
@@ -85,8 +85,6 @@
 					<div class="tile"><div class="num">150+</div><div class="lbl">Fellowship candidates trained</div></div>
 					<div class="tile"><div class="num">6</div><div class="lbl">Open-source NGS pipelines</div></div>
 					<div class="tile"><div class="num">2016</div><div class="lbl">Clinical data science since</div></div>
-					<div class="tile wide"><h2>Now</h2><p>Researcher at the Medical Artificial Intelligence Laboratory (MAI Lab), Lagos, and MSc candidate in Cell &amp; Molecular Biology, University of Lagos (expected 2027)</p></div>
-					<div class="tile wide"><h2>Open to</h2><p>Bioinformatics roles and research collaborations, remote or relocation</p></div>
 				</div>
 			</div>
 		</section>
@@ -203,7 +201,8 @@
 						</figure>
 					</article>
 
-					<article class="project wide reveal">
+					<article class="project lead reveal">
+						<div class="lead-text">
 							<span class="kicker">Single-cell RNA-seq · Tumour immunology</span>
 							<h3><a href="https://github.com/Ceefour18/breast-cancer-macrophage-scrnaseq" target="_blank" rel="noopener">Interferon-Activated Macrophages Track T-cell Infiltration in Breast Cancer</a></h3>
 							<p>Tumour-associated macrophages across ER+, HER2+ and TNBC in two independent cohorts: discovery (GSE176078), validation (GSE161529) and a pooled analysis. Every comparison uses one value per patient, never per cell, to avoid pseudoreplication. Macrophage IFN-γ response rose with T/NK-cell infiltration (pooled ρ = 0.64, 95% CI 0.43–0.78) independent of subtype, and TNBC macrophages were more interferon-activated than T-cell levels alone predict (+0.87 SD, permutation p = 0.006), with higher CXCL9/10/11 and PD-L1/PD-L2 signalling to T cells.</p>
@@ -218,6 +217,11 @@
 							<div class="project-links">
 								<a href="https://github.com/Ceefour18/breast-cancer-macrophage-scrnaseq" target="_blank" rel="noopener">GitHub ↗</a>
 							</div>
+						</div>
+						<figure>
+							<img src="images/macrophage-ifn-tcells.png" width="1408" height="1211" loading="lazy" alt="Scatter plot of macrophage interferon-gamma score against T/NK-cell fraction for 52 patients across two cohorts, with a rising trend line; pooled rho 0.64." />
+							<figcaption>Macrophage interferon response rises with T-cell infiltration. Each point is one patient.</figcaption>
+						</figure>
 					</article>
 
 					<article class="project reveal">
@@ -272,7 +276,7 @@
 						<div class="project-links"><a href="https://github.com/Ceefour18/tcga-brca-rnaseq" target="_blank" rel="noopener">GitHub ↗</a></div>
 					</article>
 
-					<article class="project half reveal">
+					<article class="project reveal">
 						<span class="kicker">Variant interpretation</span>
 						<h3><a href="https://github.com/Ceefour18/tp53-cancer-genomics" target="_blank" rel="noopener">TP53 Cancer Genomics &amp; In Silico Protein Characterisation</a></h3>
 						<p>Processed 2,319 ClinVar variants (335 pathogenic) and modelled five TP53 hotspot mutations with BLAST and functional domain annotation, plus MEGA phylogenetic analysis. Python, Biopython and R.</p>
@@ -284,7 +288,7 @@
 						<div class="project-links"><a href="https://github.com/Ceefour18/tp53-cancer-genomics" target="_blank" rel="noopener">GitHub ↗</a></div>
 					</article>
 
-					<article class="project half reveal">
+					<article class="project reveal">
 						<span class="kicker">Medical AI · MRI</span>
 						<h3><a href="https://github.com/Ceefour18/brats-africa-3dunet-segmentation" target="_blank" rel="noopener">BraTS-Africa Brain Tumour Segmentation</a></h3>
 						<p>3D U-Net glioma segmentation model trained and evaluated on African MRI data (SPARK dataset), deployed as a live Streamlit demo with transparent reporting of performance and limitations. Built at the MAI Lab.</p>
