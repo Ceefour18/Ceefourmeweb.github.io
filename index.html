@@ -86,7 +86,7 @@
 							</li>
 							<li>
 								<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
-								<span><strong>Education:</strong> MSc Cell &amp; Molecular Biology, University of Lagos (expected 2027) · MPH coursework (Epidemiology option), University of Lagos</span>
+								<span><strong>Education:</strong> MSc Cell &amp; Molecular Biology, University of Lagos (expected 2027) · MSc Public Health (Epidemiology), University of Lagos (coursework completed 2021)</span>
 							</li>
 							<li>
 								<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -111,19 +111,8 @@
 				<div class="about-grid">
 					<div class="section-label">About</div>
 					<div class="about-text">
-						<p>Bioinformatician and clinical data scientist with a strong quantitative research background and hands-on experience in NGS and cancer genomics.</p>
-						<p>
-							I work across WGS, WES, bulk RNA-seq and scRNA-seq, and I care about why each step is there, not just the tool that runs it. Before trusting a result I ask what could produce it by accident, such as contamination, batch effects or pseudoreplication, so my comparisons are made per patient and my variant calls are benchmarked against a truth set.
-						</p>
-						<p>
-							My foundation is in epidemiology and biostatistics. I have analysed data for clinical investigators, from study design and sample size planning to regression, survival and predictive modelling. This work has contributed to seven publications, and I train postgraduate fellowship candidates in research methods.
-						</p>
-						<p>
-							My training in microbiology and cell and molecular biology means I understand the wet lab side: how these data are produced at the bench, from sample handling and library preparation to sequencing, and where technical artefacts can enter.
-						</p>
-						<p>
-							At the MAI Lab I curate brain MRI data and evaluate segmentation models on African glioma scans — work driven by a simple conviction: African patients deserve to be well represented in the data that shapes precision medicine.
-						</p>
+						<p>I am a <strong>Bioinformatician and Clinical Data Scientist</strong> with a strong quantitative research background and hands-on experience in NGS and cancer genomics. I work across whole-genome sequencing (WGS), whole-exome sequencing (WES), bulk RNA-seq and single-cell RNA-seq. My approach goes beyond running computational tools; I am interested in understanding the biological questions behind the data, the assumptions underlying each method and the factors that could produce misleading results. My foundation in epidemiology and biostatistics comes from several years of supporting clinical investigators, covering study design, sample size determination, regression, survival analysis and predictive modelling.</p>
+						<p>I work with Python, R, SQL and Linux/Bash, and have an interest in reproducible bioinformatics workflows, high-performance computing and computational approaches to understanding complex biological systems. My research interests include cancer genomics, tumour microenvironment, gene regulation, single-cell and spatial transcriptomics, and precision medicine. I am particularly interested in applying computational methods and emerging single-cell foundation models to understand cellular heterogeneity and disease mechanisms, with a growing focus on research relevant to underrepresented populations.</p>
 						<div class="focus-list">
 							<span class="chip accent">Cancer genomics</span>
 							<span class="chip accent">Somatic variant calling</span>
@@ -153,11 +142,12 @@
 					<li class="tl-item reveal">
 						<div class="tl-when">2026 – Present<br /><span class="now">Current</span></div>
 						<div>
-							<h3>Research Intern</h3>
+							<h3>Researcher</h3>
 							<div class="tl-org">Medical Artificial Intelligence Laboratory (MAI Lab) · Lagos, Nigeria</div>
 							<ul>
-								<li>Curated brain MRI data for medical AI: organised multi-sequence scans and segmentation labels, checked image–label consistency and quality, and prepared standardised datasets for model training and evaluation.</li>
-								<li>Built and deployed a BraTS-Africa 3D U-Net brain tumour segmentation model on African glioma MRI data (SPARK dataset), with a live Streamlit demo and transparent reporting of performance and limitations.</li>
+								<li>Curate multi-sequence brain MRI datasets: organise scans and segmentation labels, check image–label consistency and quality, and prepare standardised data for model training and evaluation.</li>
+								<li>Built and deployed a 3D U-Net brain tumour segmentation model on African glioma MRI (BraTS-Africa, SPARK dataset), with a live Streamlit demo and transparent reporting of performance and limitations.</li>
+								<li>Contribute to the lab's genomics capacity through reproducible, containerised workflows and documentation shared with colleagues; spatial transcriptomics of metastatic pancreatic cancer is planned next.</li>
 							</ul>
 						</div>
 					</li>
@@ -204,7 +194,40 @@
 				<div class="projects">
 					<article class="project featured reveal">
 						<div style="display:flex;flex-direction:column;gap:12px;">
-							<span class="kicker">New · Single-cell RNA-seq · Tumour immunology</span>
+							<span class="kicker">New · Preregistered benchmark · Single-cell foundation models</span>
+							<h3><a href="https://doi.org/10.5281/zenodo.25289131" target="_blank" rel="noopener">Ancestry Bias in Single-Cell Foundation Models</a></h3>
+							<p>Are foundation models less accurate at annotating immune cells from donors of African ancestry? I compared Geneformer, scGPT, UCE and scFoundation with PCA, scVI and CellTypist on blood cells from 147 African American and European American donors. None of the foundation models showed a meaningful gap: differences in the primary cohort were 0.7–1.3 macro-F1 points, under the 2-point threshold fixed in advance. CellTypist, which relies on an external reference atlas, had a 3.75-point gap.</p>
+							<p>Errors clustered at the NK/CD8 T-cell boundary, where the reference labels appeared less consistent for African American donors. In a separate test, scGPT fine-tuned only on European American donors showed a 2.3-point gap. Run as a Nextflow pipeline on the MAI Lab SLURM HPC; the preprint is not yet peer-reviewed.</p>
+							<div class="metrics">
+								<span class="chip">147 donors</span>
+								<span class="chip">2 cohorts</span>
+								<span class="chip">4 foundation models</span>
+								<span class="chip">Preregistered (OSF)</span>
+								<span class="chip">Nextflow · SLURM · GPU</span>
+							</div>
+							<div class="project-links">
+								<a href="https://doi.org/10.5281/zenodo.25289131" target="_blank" rel="noopener">Preprint ↗</a>
+								<a href="https://doi.org/10.17605/OSF.IO/XED6M" target="_blank" rel="noopener">Preregistration ↗</a>
+								<a href="https://github.com/Ceefour18/fm-ancestry-bias" target="_blank" rel="noopener">GitHub ↗</a>
+							</div>
+						</div>
+						<div class="featured-side">
+							<h4>Study design</h4>
+							<ol class="pipeline">
+								<li>Preregister the plan and 2-point threshold</li>
+								<li>QC and fixed donor splits</li>
+								<li>Embed cells with each model</li>
+								<li>Train classifiers on European American donors</li>
+								<li>Score macro-F1 per donor</li>
+								<li>Test gaps for equivalence</li>
+								<li>Replicate in a second cohort</li>
+							</ol>
+						</div>
+					</article>
+
+					<article class="project featured reveal">
+						<div style="display:flex;flex-direction:column;gap:12px;">
+							<span class="kicker">Single-cell RNA-seq · Tumour immunology</span>
 							<h3><a href="https://github.com/Ceefour18/breast-cancer-macrophage-scrnaseq" target="_blank" rel="noopener">Interferon-Activated Macrophages Track T-cell Infiltration in Breast Cancer</a></h3>
 							<p>Tumour-associated macrophages across ER+, HER2+ and TNBC in two independent cohorts: discovery (GSE176078), validation (GSE161529) and a pooled analysis. Every comparison uses one value per patient, never per cell, to avoid pseudoreplication. Macrophage IFN-γ response rose with T/NK-cell infiltration (pooled ρ = 0.64, 95% CI 0.43–0.78) independent of subtype, and TNBC macrophages were more interferon-activated than T-cell levels alone predict (+0.87 SD, permutation p = 0.006), with higher CXCL9/10/11 and PD-L1/PD-L2 signalling to T cells.</p>
 							<p>Scanpy, Harmony, PyDESeq2 and LIANA, orchestrated with Nextflow on the MAI Lab SLURM HPC. Findings are associations; direction of effect cannot be established from observational single-cell data.</p>
@@ -338,7 +361,7 @@
 			<div class="container">
 				<div class="section-head reveal">
 					<div class="section-label">Technical skills</div>
-					<div><h2>Tools I use day to day</h2></div>
+					<div><h2>Methods and tools I use day to day</h2></div>
 				</div>
 				<div class="skills reveal">
 					<div class="skill-row">
@@ -377,6 +400,24 @@
 							<span class="chip">FASTQ</span><span class="chip">BAM</span><span class="chip">VCF</span><span class="chip">Expression matrices</span><span class="chip">Single-cell matrices</span><span class="chip">Methylation arrays</span><span class="chip">MRI</span><span class="chip">Clinical datasets</span>
 						</div>
 					</div>
+					<div class="skill-row">
+						<h3>Study design &amp; methodology</h3>
+						<div class="focus-list">
+							<span class="chip">Sample size calculation</span><span class="chip">Statistical analysis plans</span><span class="chip">Observational study design</span><span class="chip">Clinical study design</span>
+						</div>
+					</div>
+					<div class="skill-row">
+						<h3>Statistical analysis &amp; programming</h3>
+						<div class="focus-list">
+							<span class="chip">Regression modelling</span><span class="chip">Multivariate analysis</span><span class="chip">Nonparametric methods</span><span class="chip">Survival analysis (Kaplan–Meier, Cox)</span><span class="chip">Longitudinal data analysis</span><span class="chip">Causal inference</span><span class="chip">Predictive modelling</span><span class="chip">Reproducible analysis</span>
+						</div>
+					</div>
+					<div class="skill-row" style="grid-column: 1 / -1;">
+						<h3>Manuscript support</h3>
+						<div class="focus-list">
+							<span class="chip">Manuscript analyses</span><span class="chip">Interpretation of findings</span><span class="chip">Data visualisation</span>
+						</div>
+					</div>
 					<div class="skill-row" style="grid-column: 1 / -1;">
 						<h3>Spatial transcriptomics (in progress)</h3>
 						<div class="focus-list">
@@ -384,9 +425,15 @@
 						</div>
 					</div>
 					<div class="skill-row" style="grid-column: 1 / -1;">
+						<h3>Molecular biology (knowledge of)</h3>
+						<div class="focus-list">
+							<span class="chip">CRISPR-Cas9 gene editing</span><span class="chip">Gene knockout</span><span class="chip">Gene knockdown (RNAi: siRNA, shRNA)</span>
+						</div>
+					</div>
+					<div class="skill-row" style="grid-column: 1 / -1;">
 						<h3>Also proficient</h3>
 						<div class="focus-list">
-							<span class="chip">GWAS QC</span><span class="chip">COSMIC mutational signatures</span><span class="chip">MEGA phylogenetics</span><span class="chip">Survival analysis (Kaplan–Meier, Cox)</span><span class="chip">Streamlit</span><span class="chip">Power BI</span><span class="chip">REDCap</span><span class="chip">SPSS</span><span class="chip">Stata</span><span class="chip">Epi Info</span>
+							<span class="chip">GWAS QC</span><span class="chip">COSMIC mutational signatures</span><span class="chip">MEGA phylogenetics</span><span class="chip">Streamlit</span><span class="chip">Power BI</span><span class="chip">REDCap</span><span class="chip">SPSS</span><span class="chip">Stata</span><span class="chip">Epi Info</span>
 						</div>
 					</div>
 				</div>
@@ -403,9 +450,20 @@
 
 				<div class="two-col reveal">
 					<div>
+						<h3 class="col-title">Preprint</h3>
+						<ul class="plain-list" style="margin-bottom:36px;">
+							<li>
+								<a class="pub-title" href="https://doi.org/10.5281/zenodo.25289131" target="_blank" rel="noopener">Do single-cell foundation models annotate immune cells less accurately for donors of African ancestry?</a>
+								<span class="pub-meta"><em>Zenodo</em> · 2026 · Sole author · Not yet peer-reviewed · <a href="https://doi.org/10.17605/OSF.IO/XED6M" target="_blank" rel="noopener">Preregistration</a> · <a href="https://doi.org/10.5281/zenodo.24570230" target="_blank" rel="noopener">Code</a></span>
+							</li>
+						</ul>
 						<h3 class="col-title">Publications · 7 peer-reviewed</h3>
 						<p class="pub-meta" style="display:block;margin:0 0 14px;">Co-author on each paper; my contribution was the biostatistics: analysis plan, data analysis and interpretation of results.</p>
 						<ul class="plain-list">
+							<li>
+								<a class="pub-title" href="https://doi.org/10.4103/jcls.jcls_88_25" target="_blank" rel="noopener">Determinants of diabetic foot ulcer among persons with diabetes mellitus attending an outpatient clinic in a Nigerian tertiary hospital: a cross-sectional study</a>
+								<span class="pub-meta"><em>Journal of Clinical Sciences</em> · 2025</span>
+							</li>
 							<li>
 								<a class="pub-title" href="https://ajol.info/index.php/njcm/article/view/275091" target="_blank" rel="noopener">Association between social support and glycaemic control among older type 2 diabetes patients attending the Family Medicine Clinic, Lagos State University Teaching Hospital</a>
 								<span class="pub-meta"><em>Nigerian Journal of Clinical Medicine</em> · 2024</span>
@@ -430,10 +488,6 @@
 								<a class="pub-title" href="https://doi.org/10.1371/journal.pone.0266432" target="_blank" rel="noopener">Prevalence and determinants of peripheral arterial disease in children with nephrotic syndrome</a>
 								<span class="pub-meta"><em>PLOS ONE</em> · 2022</span>
 							</li>
-							<li>
-								<a class="pub-title" href="https://doi.org/10.1530/endoabs.65.P213" target="_blank" rel="noopener">Determinants for developing foot ulcer among persons with diabetes mellitus attending outpatient clinic in a tertiary hospital in Nigeria</a>
-								<span class="pub-meta"><em>Endocrine Abstracts (Society for Endocrinology BES 2019)</em> · 2019</span>
-							</li>
 						</ul>
 						<a class="more-link" href="https://github.com/Ceefour18/Peer-reviewed-Publication" target="_blank" rel="noopener">Read the papers on GitHub ↗</a>
 					</div>
@@ -442,7 +496,7 @@
 						<h3 class="col-title">Education</h3>
 						<ul class="plain-list">
 							<li><span class="t">MSc Cell and Molecular Biology</span><span class="s">University of Lagos · Expected 2027</span></li>
-							<li><span class="t">MPH coursework (Epidemiology option)</span><span class="s">University of Lagos</span></li>
+							<li><span class="t">MSc Public Health (Epidemiology)</span><span class="s">University of Lagos · Coursework completed, 2021</span></li>
 							<li><span class="t">BSc Microbiology</span><span class="s">University of Lagos · 2016</span></li>
 						</ul>
 					</div>
