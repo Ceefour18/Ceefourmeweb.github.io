@@ -1,0 +1,108 @@
+/* Modern theme, loaded after calm.css (base layout). White and cool grey, navy ink, cobalt, a little coral. */
+:root {
+	--bg: #ffffff; --surface: #f4f7fa; --surface-2: #e9eef4;
+	--ink: #0f1b2d; --ink-soft: #3a475a; --muted: #566274; --line: #d9e0e9;
+	--accent: #2456e6; --accent-soft: #e8eefd; --accent-ink: #ffffff; --sand: #c2402f;
+	--band: #0f1b2d;
+	--serif: "Schibsted Grotesk", system-ui, sans-serif;
+	--radius: 12px; --max: 1160px;
+	--shadow: 0 10px 30px rgba(15, 27, 45, .08);
+}
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme="light"]) {
+		--bg: #0c1422; --surface: #131e30; --surface-2: #1c2a40;
+		--ink: #eef3fa; --ink-soft: #bdc8d8; --muted: #94a2b6; --line: #273650;
+		--accent: #8aabff; --accent-soft: #1b2b4f; --accent-ink: #0c1422; --sand: #ff9384; --band: #1b2b4f;
+		--shadow: 0 10px 30px rgba(0, 0, 0, .3);
+	}
+}
+:root[data-theme="dark"] {
+	--bg: #0c1422; --surface: #131e30; --surface-2: #1c2a40;
+	--ink: #eef3fa; --ink-soft: #bdc8d8; --muted: #94a2b6; --line: #273650;
+	--accent: #8aabff; --accent-soft: #1b2b4f; --accent-ink: #0c1422; --sand: #ff9384; --band: #1b2b4f;
+	--shadow: 0 10px 30px rgba(0, 0, 0, .3);
+}
+
+h1, h2, h3, .brand { font-weight: 700; }
+.brand span { color: inherit; }
+.btn, .nav a { border-radius: 8px; }
+.section-label, .col-title, .project .kicker, .featured-side h4, .contact-list .k, .tl-when {
+	font-family: var(--sans); text-transform: none; letter-spacing: 0; font-size: .92rem; font-weight: 600;
+}
+.chip { font-family: var(--sans); font-size: .84rem; border-radius: 6px; }
+.section-head h2 { letter-spacing: -.025em; font-size: clamp(1.9rem, 3.6vw, 2.7rem); }
+
+/* Hero */
+.hero { padding: 64px 0 56px; }
+.hero-grid { grid-template-columns: 1.1fr 1fr; gap: 56px; }
+.hero h1 { font-size: clamp(2.6rem, 5.6vw, 4.5rem); line-height: 1.02; letter-spacing: -.04em; text-wrap: balance; margin-bottom: 20px; }
+.hero .role { font-size: 1.3rem; line-height: 1.4; color: var(--ink); margin-bottom: 10px; }
+.hero-place { color: var(--muted); font-weight: 500; margin-bottom: 16px; }
+.hero-fig { margin: 0; }
+.hero-fig img { width: 100%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 10px; }
+.hero-fig figcaption { margin-top: 12px; font-size: .92rem; line-height: 1.5; color: var(--muted); }
+.hero-fig strong { color: var(--ink); }
+
+/* Highlights bento */
+.bento { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 56px; }
+.tile { background: var(--surface); border-radius: var(--radius); padding: 22px; }
+.tile .num { font-family: var(--serif); font-weight: 700; font-size: 2.6rem; line-height: 1; letter-spacing: -.03em; color: var(--ink); }
+.tile .lbl { margin-top: 8px; font-size: .94rem; line-height: 1.4; color: var(--ink-soft); }
+.tile.wide { grid-column: span 2; }
+.tile h2 { font-size: 1.05rem; margin-bottom: 8px; }
+.tile p { margin: 0; font-size: .97rem; line-height: 1.55; color: var(--ink-soft); }
+.tile.key { background: var(--accent); }
+.tile.key .num, .tile.key .lbl { color: var(--accent-ink); }
+
+/* Projects bento */
+.projects { grid-template-columns: repeat(6, 1fr); gap: 16px; }
+.projects > .project { grid-column: span 2; }
+.projects > .project.half, .projects > .project:last-child:nth-child(even) { grid-column: span 3; }
+.projects > .project.wide { grid-column: span 4; }
+.projects > .project.lead { align-items: center; grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1.15fr; gap: 36px; padding: 34px; }
+.project.lead h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); letter-spacing: -.02em; }
+.project.lead img { width: 100%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+.project.lead figure { margin: 0; }
+.project.lead figcaption { margin-top: 10px; font-size: .88rem; line-height: 1.5; color: var(--muted); }
+.project h3 { font-size: 1.22rem; line-height: 1.3; }
+
+/* Skills */
+.skill-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.skill-cols > div { border-top: 3px solid var(--accent); padding-top: 18px; }
+.skill-cols h3 { font-size: 1.3rem; margin-bottom: 18px; }
+.skill-cols dl { margin: 0; }
+.skill-cols dt { font-weight: 600; font-size: .98rem; }
+.skill-cols dd { margin: 2px 0 16px; font-size: .96rem; line-height: 1.55; color: var(--ink-soft); }
+
+.cv-band { background: var(--band); border-radius: var(--radius); }
+.cv-band h2 { color: #fff; }
+.cv-band p { color: #ccd6e6; }
+.cv-band .btn-primary { background: #fff; color: #0f1b2d; }
+.cv-band .btn-ghost { color: #fff; border-color: #64748f; }
+.cv-band .btn-ghost:hover { background: transparent; border-color: #fff; }
+
+@media (max-width: 860px) {
+	.hero { padding: 40px 0 44px; }
+	.hero-grid { grid-template-columns: 1fr; gap: 36px; }
+	.bento { grid-template-columns: repeat(2, 1fr); margin-top: 40px; }
+	.tile { padding: 18px; }
+	.projects { grid-template-columns: 1fr; }
+	.projects > .project, .projects > .project.half, .projects > .project.wide, .projects > .project.lead, .projects > .project:last-child:nth-child(even) { grid-column: 1; }
+	.projects > .project.lead { grid-template-columns: minmax(0, 1fr); padding: 22px; gap: 22px; }
+	.skill-cols { grid-template-columns: 1fr; gap: 28px; }
+}
+
+/* CV and case study pages */
+.eyebrow { font-family: var(--sans); font-size: .95rem; font-weight: 600; text-transform: none; letter-spacing: 0; }
+.doc { background: var(--bg); border: 0; box-shadow: none; padding: 0; }
+.doc h1 { letter-spacing: -.03em; font-size: clamp(2.2rem, 5vw, 3.2rem); }
+.doc h2 {
+	font-family: var(--serif); font-size: 1.45rem; font-weight: 700; letter-spacing: -.015em; text-transform: none;
+	color: var(--ink); margin: 48px 0 18px; padding: 16px 0 0; border-bottom: 0; border-top: 3px solid var(--accent);
+}
+.doc-entry-head .when { font-family: var(--sans); font-size: .9rem; font-weight: 500; }
+.doc-entry .where { font-style: normal; }
+.case-metrics .v { font-weight: 700; letter-spacing: -.02em; }
+.case-metrics div { background: var(--surface); }
+@media (max-width: 700px) { .doc { padding: 0; } }
+@media print { .doc h2 { color: #0f1b2d; margin-top: 18px; padding-top: 8px; border-top-width: 1px; } }
