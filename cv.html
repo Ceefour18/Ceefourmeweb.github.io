@@ -58,18 +58,19 @@
 				</div>
 
 				<h2>Professional profile</h2>
-				<p>Bioinformatician and Clinical Data Scientist with a strong quantitative research background and hands-on experience in NGS and cancer genomics. Experienced in WGS, WES, bulk RNA-seq and scRNA-seq analysis, with practical expertise in GATK4/Mutect2, SAMtools, DESeq2, Seurat, Scanpy and Nextflow/nf-core, and currently extending into spatial transcriptomics. Builds reproducible, containerised workflows and applies clinical research expertise to genomic and biomedical datasets.</p>
+				<p>Bioinformatician and Clinical Data Scientist with a strong quantitative research background and hands-on experience in NGS and cancer genomics. Experienced in WGS, WES, bulk RNA-seq, scRNA-seq and spatial transcriptomics analysis, with practical expertise in GATK4/Mutect2, SAMtools, DESeq2, Seurat, Scanpy, cell2location and Nextflow/nf-core. Builds reproducible, containerised workflows and applies clinical research expertise to genomic and biomedical datasets.</p>
 
 				<h2>Technical skills</h2>
 				<dl class="skill-table">
 					<dt>Core NGS &amp; variant analysis</dt><dd>GATK4/Mutect2 (somatic calling, BQSR), BWA-MEM, SAMtools, bedtools, SnpEff, FastQC, Trimmomatic, BLAST</dd>
-					<dt>Transcriptomics &amp; single-cell</dt><dd>DESeq2/PyDESeq2, Seurat v5, Scanpy, Harmony, LIANA, clusterProfiler/GSEA; spatial transcriptomics in progress (10x Visium, Squidpy, cell2location, Seurat spatial)</dd>
-					<dt>Workflows &amp; compute</dt><dd>Nextflow/nf-core, Docker, AWS EC2, HPC (SLURM), Google Colab, Git/GitHub</dd>
+					<dt>Transcriptomics &amp; single-cell</dt><dd>DESeq2/PyDESeq2, Seurat v5, Scanpy, scVI, Harmony, LIANA, decoupler/PROGENy, clusterProfiler/GSEA</dd>
+					<dt>Spatial transcriptomics</dt><dd>10x Visium, cell2location deconvolution, Squidpy, niche and co-localisation analysis; Seurat spatial (in progress)</dd>
+					<dt>Workflows &amp; compute</dt><dd>Nextflow/nf-core, Docker, AWS EC2, HPC (SLURM), Google Colab, Quarto, Git/GitHub</dd>
 					<dt>Programming</dt><dd>Python (Biopython), R (Bioconductor), Bash/Linux, SQL</dd>
 					<dt>Data types</dt><dd>FASTQ, BAM, VCF, count/expression and single-cell matrices, methylation arrays, MRI, clinical datasets</dd>
 					<dt>AI &amp; machine learning</dt><dd>LLM and RAG applications, deep learning (3D U-Net), predictive modelling</dd>
 					<dt>Study design &amp; methodology</dt><dd>Sample size calculations, statistical analysis plans, observational and clinical study design</dd>
-					<dt>Statistical analysis &amp; programming</dt><dd>Regression modelling, multivariate analysis, nonparametric methods, survival analysis (Kaplan–Meier, Cox), longitudinal data analysis, causal inference, predictive modelling, reproducible analysis</dd>
+					<dt>Statistical analysis &amp; programming</dt><dd>Regression modelling, multivariate analysis, nonparametric methods, permutation testing, compositional data analysis, survival analysis (Kaplan–Meier, Cox), longitudinal data analysis, causal inference, predictive modelling, reproducible analysis</dd>
 					<dt>Manuscript support</dt><dd>Manuscript analyses, interpretation of findings, data visualisation</dd>
 					<dt>Molecular biology</dt><dd>Knowledge of CRISPR-Cas9 gene editing, gene knockout and gene knockdown (RNAi: siRNA, shRNA)</dd>
 					<dt>Also proficient</dt><dd>GWAS QC, COSMIC mutational signatures, MEGA phylogenetics, Streamlit, Power BI, REDCap, SPSS, Stata, Epi Info</dd>
@@ -117,6 +118,14 @@
 					<ul>
 						<li>Compared four foundation models (Geneformer, scGPT, UCE, scFoundation) with PCA, scVI and CellTypist on blood cells from 147 African American and European American donors in two cohorts; Nextflow pipeline on SLURM with GPU.</li>
 						<li>No foundation model showed a meaningful ancestry gap (0.7–1.3 macro-F1 points in the primary cohort, under a 2-point threshold fixed in advance); CellTypist, which uses an external reference atlas, had a 3.75-point gap.</li>
+					</ul>
+				</div>
+				<div class="doc-entry">
+					<div class="doc-entry-head"><h3>Fibroblast–Macrophage Niche in Breast Cancer (Spatial Transcriptomics)</h3></div>
+					<div class="where"><a href="https://github.com/Ceefour18/brca-spatial-atlas" target="_blank" rel="noopener">github.com/Ceefour18/brca-spatial-atlas</a> · <a href="https://ceefour18.github.io/brca-spatial-atlas/" target="_blank" rel="noopener">report</a></div>
+					<ul>
+						<li>Deconvolved 43 Visium sections from 22 patients (GSE210616; 55,511 spots) against a 98,491-cell single-cell reference (GSE176078), with patient-level statistics and automated label-purity checks.</li>
+						<li>Myofibroblastic fibroblasts and APOE+ macrophages co-localised in 21 of 22 patients (median ρ = 0.51, p = 1.4 × 10⁻⁶), in line with a published niche. Tools: cell2location, Squidpy, scVI, Scanpy, LIANA, decoupler, Quarto.</li>
 					</ul>
 				</div>
 				<div class="doc-entry">

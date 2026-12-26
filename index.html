@@ -5,7 +5,7 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 	<title>Clement Akinsola — Bioinformatician</title>
 	<meta name="description" content="Akinsola Clement Morakinyo — bioinformatician and clinical data scientist in Lagos, Nigeria. Cancer genomics, NGS analysis (WGS, WES, bulk and single-cell RNA-seq, tumour immunology) and medical AI model evaluation." />
-	<meta name="keywords" content="Bioinformatics, Cancer Genomics, NGS, WGS, WES, RNA-seq, scRNA-seq, GATK4, Mutect2, Seurat, Scanpy, DESeq2, Nextflow, nf-core, Medical AI, Brain tumour segmentation, Clinical Data Science, Lagos, Nigeria" />
+	<meta name="keywords" content="Bioinformatics, Cancer Genomics, NGS, WGS, WES, RNA-seq, scRNA-seq, Spatial transcriptomics, Visium, cell2location, GATK4, Mutect2, Seurat, Scanpy, DESeq2, Nextflow, nf-core, Medical AI, Brain tumour segmentation, Clinical Data Science, Lagos, Nigeria" />
 	<meta name="author" content="Akinsola Clement Morakinyo" />
 	<meta name="robots" content="index, follow" />
 	<meta property="og:title" content="Clement Akinsola — Bioinformatician" />
@@ -83,7 +83,7 @@
 				<div class="bento" aria-label="Highlights">
 					<div class="tile key"><div class="num">7</div><div class="lbl">Peer-reviewed publications</div></div>
 					<div class="tile"><div class="num">150+</div><div class="lbl">Fellowship candidates trained</div></div>
-					<div class="tile"><div class="num">6</div><div class="lbl">Open-source NGS pipelines</div></div>
+					<div class="tile"><div class="num">7</div><div class="lbl">Open-source NGS pipelines</div></div>
 					<div class="tile"><div class="num">2016</div><div class="lbl">Clinical data science since</div></div>
 				</div>
 			</div>
@@ -198,6 +198,30 @@
 						<figure>
 							<img src="images/ancestry-gaps.png" width="1956" height="967" loading="lazy" alt="Accuracy gap between African American and European American donors for seven methods in two cohorts. Estimated gaps for all four foundation models are under 2 points; CellTypist's is minus 3.7 in the primary cohort." />
 							<figcaption>Accuracy gap by method in each cohort, with 95% confidence intervals. The estimated gap for all four foundation models is under 2 points.</figcaption>
+						</figure>
+					</article>
+
+					<article class="project lead reveal">
+						<div class="lead-text">
+							<span class="kicker">Spatial transcriptomics · Tumour microenvironment</span>
+							<h3><a href="https://ceefour18.github.io/brca-spatial-atlas/" target="_blank" rel="noopener">A Fibroblast–Macrophage Niche in Breast Cancer, Mapped with Spatial Transcriptomics</a></h3>
+							<p>Can a published spatial finding be recovered from independent public data? I deconvolved 43 Visium sections from 22 patients (GSE210616) with cell2location, using a 98,491-cell single-cell reference (GSE176078). Myofibroblastic fibroblasts and APOE+ macrophages shared the same tissue in 21 of 22 patients (median ρ = 0.51, p = 1.4 × 10⁻⁶), in line with the published niche. The patient is the unit of analysis throughout, never the spot.</p>
+							<p>In exploratory analysis, TGF-β activity was higher in the niche in all 22 patients. These are associations from a single cohort.</p>
+							<div class="metrics">
+								<span class="chip">22 patients</span>
+								<span class="chip">43 Visium sections</span>
+								<span class="chip">55,511 spots</span>
+								<span class="chip">Median ρ = 0.51</span>
+								<span class="chip">cell2location · Squidpy · scVI</span>
+							</div>
+							<div class="project-links">
+								<a href="https://ceefour18.github.io/brca-spatial-atlas/" target="_blank" rel="noopener">Read the report ↗</a>
+								<a href="https://github.com/Ceefour18/brca-spatial-atlas" target="_blank" rel="noopener">GitHub ↗</a>
+							</div>
+						</div>
+						<figure>
+							<img src="images/spatial-niche.png" width="1832" height="1502" loading="lazy" alt="Bar chart of cell types that share stromal tissue with myofibroblastic fibroblasts. Transitioning fibroblasts and APOE+ macrophages rank highest; CD4 T cells, memory B cells and cancer cells are negative." />
+							<figcaption>Cell types found with (blue) or apart from (orange) myofibroblastic fibroblasts, within stroma only. APOE+ macrophages, in bold, remain among the closest partners.</figcaption>
 						</figure>
 					</article>
 
@@ -329,8 +353,8 @@
 						<h3>Genomics</h3>
 						<dl>
 							<dt>NGS &amp; variant analysis</dt><dd>GATK4/Mutect2, BQSR, BWA-MEM, SAMtools, bedtools, SnpEff, FastQC, Trimmomatic, BLAST, GWAS QC, COSMIC mutational signatures, MEGA phylogenetics</dd>
-							<dt>Transcriptomics &amp; single-cell</dt><dd>DESeq2/PyDESeq2, Seurat v5, Scanpy, Harmony, LIANA, clusterProfiler/GSEA</dd>
-							<dt>Spatial transcriptomics (in progress)</dt><dd>10x Visium, Squidpy, cell2location, Seurat spatial</dd>
+							<dt>Transcriptomics &amp; single-cell</dt><dd>DESeq2/PyDESeq2, Seurat v5, Scanpy, scVI, Harmony, LIANA, decoupler/PROGENy, clusterProfiler/GSEA</dd>
+							<dt>Spatial transcriptomics</dt><dd>10x Visium, cell2location deconvolution, Squidpy, niche and co-localisation analysis; Seurat spatial (in progress)</dd>
 							<dt>Molecular biology (knowledge of)</dt><dd>CRISPR-Cas9 gene editing, gene knockout, gene knockdown (RNAi: siRNA, shRNA)</dd>
 							<dt>Data types</dt><dd>FASTQ, BAM, VCF, expression and single-cell matrices, methylation arrays, MRI, clinical datasets</dd>
 						</dl>
@@ -339,7 +363,7 @@
 						<h3>Statistics &amp; epidemiology</h3>
 						<dl>
 							<dt>Study design &amp; methodology</dt><dd>Sample size calculation, statistical analysis plans, observational and clinical study design</dd>
-							<dt>Statistical analysis</dt><dd>Regression modelling, multivariate analysis, nonparametric methods, survival analysis (Kaplan–Meier, Cox), longitudinal data analysis, causal inference, predictive modelling, reproducible analysis</dd>
+							<dt>Statistical analysis</dt><dd>Regression modelling, multivariate analysis, nonparametric methods, permutation testing, compositional data analysis, survival analysis (Kaplan–Meier, Cox), longitudinal data analysis, causal inference, predictive modelling, reproducible analysis</dd>
 							<dt>Manuscript support</dt><dd>Manuscript analyses, interpretation of findings, data visualisation</dd>
 							<dt>Software</dt><dd>SPSS, Stata, Epi Info, REDCap</dd>
 						</dl>
@@ -348,7 +372,7 @@
 						<h3>Computing &amp; AI</h3>
 						<dl>
 							<dt>Programming</dt><dd>Python (Biopython), R (Bioconductor), Bash/Linux, SQL</dd>
-							<dt>Workflows &amp; compute</dt><dd>Nextflow/nf-core, Docker, HPC (SLURM), AWS EC2, Google Colab, Git/GitHub</dd>
+							<dt>Workflows &amp; compute</dt><dd>Nextflow/nf-core, Docker, HPC (SLURM), AWS EC2, Google Colab, Quarto, Git/GitHub</dd>
 							<dt>AI &amp; machine learning</dt><dd>LLM and RAG applications, deep learning (3D U-Net), predictive modelling</dd>
 							<dt>Dashboards</dt><dd>Streamlit, Power BI</dd>
 						</dl>
